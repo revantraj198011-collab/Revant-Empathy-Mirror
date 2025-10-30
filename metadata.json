@@ -1,0 +1,8 @@
+{
+  "name": "Revant Empathy Mirror AI",
+  "description": "An expert Emotional Intelligence Coach who provides real-time, multimodal feedback to help you improve your communication skills in various professional scenarios. Practice for job interviews, conflict resolution, or public speaking and get instant coaching on your emotional congruence.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

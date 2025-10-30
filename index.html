@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-g" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Revant Empathy Mirror AI</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'brand-primary': '#4338ca', // Indigo-700
+              'brand-secondary': '#6366f1', // Indigo-500
+              'brand-light': '#e0e7ff', // Indigo-100
+              'brand-dark': '#1e1b4b', // Indigo-950
+              'text-primary': '#f8fafc', // Slate-50
+              'text-secondary': '#cbd5e1', // Slate-300
+              'bg-primary': '#0f172a', // Slate-900
+              'bg-secondary': '#1e293b', // Slate-800
+              'bg-tertiary': '#334155', // Slate-700
+              'accent-success': '#22c55e', // Green-500
+              'accent-warning': '#facc15', // Yellow-400
+              'accent-danger': '#ef4444', // Red-500
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.25.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-bg-primary text-text-primary antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
